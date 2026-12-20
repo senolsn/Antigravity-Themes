@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <defs>
+    <!-- Yumuşak geçişli, kenar çizgisiz yarı saydam okuma sütunu perdesi -->
+    <linearGradient id="columnVeil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E1117" stop-opacity="0"/>
+      <stop offset="10%" stop-color="#0E1117" stop-opacity="0.3"/>
+      <stop offset="22%" stop-color="#0E1117" stop-opacity="0.54"/>
+      <stop offset="78%" stop-color="#0E1117" stop-opacity="0.54"/>
+      <stop offset="90%" stop-color="#0E1117" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#0E1117" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .edge-rain { animation: edgeRain 2.2s linear infinite; }
+    @keyframes edgeRain {
+      0% { transform: translateY(-140px); }
+      100% { transform: translateY(280px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .edge-rain { animation: none !important; }
+    }
+  </style>
+
+  <rect x="0" y="0" width="1000" height="1000" fill="url(#columnVeil)"/>
+  <g class="edge-rain" stroke="#D5E3F5" stroke-width="1" opacity="0.14">
+    <line x1="22" y1="0" x2="18" y2="90"/>
+    <line x1="34" y1="260" x2="30" y2="350"/>
+    <line x1="18" y1="540" x2="14" y2="630"/>
+    <line x1="978" y1="80" x2="974" y2="170"/>
+    <line x1="966" y1="340" x2="962" y2="430"/>
+    <line x1="982" y1="620" x2="978" y2="710"/>
+  </g>
+</svg>

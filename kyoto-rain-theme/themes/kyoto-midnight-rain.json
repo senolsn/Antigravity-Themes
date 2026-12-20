@@ -1,0 +1,62 @@
+{
+  "id": "kyoto-midnight-rain",
+  "label": "Kyoto Yağmurlu Gece",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0E1117",
+    "foreground": "#ECE7DF",
+    "primary": "#E8A44C",
+    "primaryForeground": "#140F0A",
+    "codeForeground": "#F2B8C6",
+    "sidebar": "#0A0D12",
+    "card": "#161B24",
+    "homeGlow": "#E8A44C26",
+    "border": "#F2B8C61C",
+    "cardBorder": "#E8A44C2A",
+    "link": "#F4BA6A",
+    "success": "#82C99B",
+    "warning": "#F2B857",
+    "error": "#F07B89",
+    "sidebarStrong": "#07090D",
+    "cardStrong": "#1C222E",
+    "borderStrong": "#F2B8C63D",
+    "cardBorderStrong": "#E8A44C52"
+  },
+  "syntax": {
+    "comment": "#8B94A8",
+    "punctuation": "#A6AEBF",
+    "property": "#F2B8C6",
+    "deleted": "#F07B89",
+    "inserted": "#82C99B",
+    "tag": "#F08A9B",
+    "constant": "#F4BA6A",
+    "number": "#F2A65A",
+    "string": "#95CFA9",
+    "attrName": "#E8B87D",
+    "builtin": "#9EC5E8",
+    "operator": "#D8C7B8",
+    "variable": "#ECE7DF",
+    "attrValue": "#95CFA9",
+    "keyword": "#EBA0B8",
+    "function": "#F5C272",
+    "className": "#B4D4F0",
+    "regex": "#E8997A"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/kyoto-home.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/kyoto-home.jpg",
+      "rendering": "auto",
+      "opacity": 0.85
+    },
+    "chatColumn": {
+      "src": "assets/kyoto-chat-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

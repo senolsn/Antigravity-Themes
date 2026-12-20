@@ -1,0 +1,10 @@
+# OS dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editör dosyaları
+.vscode/
+.idea/
+*.swp
+*.swo

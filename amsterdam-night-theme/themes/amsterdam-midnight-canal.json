@@ -1,0 +1,62 @@
+{
+  "id": "amsterdam-midnight-canal",
+  "label": "Amsterdam Gece Kanalı",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0D1119",
+    "foreground": "#EDE8DF",
+    "primary": "#E8A64A",
+    "primaryForeground": "#140F0A",
+    "codeForeground": "#F0B6A8",
+    "sidebar": "#090C12",
+    "card": "#151B26",
+    "homeGlow": "#E8A64A26",
+    "border": "#F0B6A81C",
+    "cardBorder": "#E8A64A2A",
+    "link": "#F4BE6E",
+    "success": "#7FC8A9",
+    "warning": "#F2B857",
+    "error": "#F07D78",
+    "sidebarStrong": "#06080D",
+    "cardStrong": "#1B2230",
+    "borderStrong": "#F0B6A83D",
+    "cardBorderStrong": "#E8A64A52"
+  },
+  "syntax": {
+    "comment": "#8A95AA",
+    "punctuation": "#A5AEC0",
+    "property": "#F0B6A8",
+    "deleted": "#F07D78",
+    "inserted": "#7FC8A9",
+    "tag": "#EE8C84",
+    "constant": "#F4BE6E",
+    "number": "#F2A65A",
+    "string": "#92CEA8",
+    "attrName": "#E8B97E",
+    "builtin": "#94C2EA",
+    "operator": "#D8C9B8",
+    "variable": "#EDE8DF",
+    "attrValue": "#92CEA8",
+    "keyword": "#EB9E95",
+    "function": "#F5C474",
+    "className": "#ACD2F2",
+    "regex": "#E89A72"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/amsterdam-home.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/amsterdam-home.jpg",
+      "rendering": "auto",
+      "opacity": 0.85
+    },
+    "chatColumn": {
+      "src": "assets/amsterdam-chat-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
