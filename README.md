@@ -4,12 +4,12 @@
 
 # 🌙 Antigravity City Themes
 
-### ✨ Amsterdam Gece Kanalı & Kyoto Yağmurlu Gece ✨
+### ✨ Amsterdam Gece Kanalı, Kyoto Yağmurlu Gece & Hogwarts Fırtınalı Gece ✨
 
 <p>
   <img src="https://img.shields.io/badge/Antigravity-UI%20Themes-E8A64A?style=for-the-badge&logoColor=140F0A" alt="Antigravity UI Themes" />
   <img src="https://img.shields.io/badge/Mode-Dark-0D1119?style=for-the-badge&labelColor=151B26" alt="Dark Mode" />
-  <img src="https://img.shields.io/badge/Themes-2-F2B8C6?style=for-the-badge&labelColor=151B26" alt="2 Themes" />
+  <img src="https://img.shields.io/badge/Themes-3-9DC2F7?style=for-the-badge&labelColor=151B26" alt="3 Themes" />
   <img src="https://img.shields.io/badge/License-MIT-7FC8A9?style=for-the-badge&labelColor=151B26" alt="MIT License" />
 </p>
 
@@ -19,8 +19,8 @@
 </p>
 
 <p>
-  Gece atmosferinden, yağmurlu sokak lambalarından ve sakin şehir ışıklarından ilham alan<br/>
-  <strong>Antigravity</strong> için hazırlanmış iki özel koyu tema eklentisi. 🌧️🏮
+  Gece atmosferinden, yağmurlu sokak lambalarından, karlı fırtına gökyüzünden ve sakin şehir ışıklarından ilham alan<br/>
+  <strong>Antigravity</strong> için hazırlanmış üç özel koyu tema eklentisi. 🌧️🏮⚡❄️
 </p>
 
 </div>
@@ -67,6 +67,25 @@
 
 ---
 
+### ⚡ 3. Hogwarts Fırtınalı Gece (`hogwarts-storm-theme`)
+
+> Gece yarısı kar fırtınası altındaki Hogwarts Şatosu'ndan ilham alan; sıcak şato mum ışığı kehribarı, elektrik mavisi yıldırım vurguları, ince kar tabakalı kış şato duvar kağıdı ve sürekli aktif çakan şimşek-kar yağışı animasyonlu SVG katmanına sahip koyu tema.
+
+<p align="center">
+  <img src="hogwarts-storm-theme/assets/hogwarts-home.jpg" alt="Hogwarts Fırtınalı Gece Önizleme" width="100%" />
+</p>
+
+| 🎯 Rol | 🏷️ Token | 🎨 Renk |
+| :--- | :--- | :--- |
+| Arka Plan | `background` | ![#0B0E17](https://img.shields.io/badge/-%230B0E17-0B0E17?style=flat-square) `#0B0E17` |
+| Metin | `foreground` | ![#EAE6DC](https://img.shields.io/badge/-%23EAE6DC-EAE6DC?style=flat-square) `#EAE6DC` |
+| Ana Vurgu | `primary` | ![#E5AE4E](https://img.shields.io/badge/-%23E5AE4E-E5AE4E?style=flat-square) `#E5AE4E` |
+| Kod Vurgusu | `codeForeground` | ![#9DC2F7](https://img.shields.io/badge/-%239DC2F7-9DC2F7?style=flat-square) `#9DC2F7` |
+| Kart Yüzeyi | `card` | ![#141926](https://img.shields.io/badge/-%23141926-141926?style=flat-square) `#141926` |
+| Bağlantı | `link` | ![#F2C46D](https://img.shields.io/badge/-%23F2C46D-F2C46D?style=flat-square) `#F2C46D` |
+
+---
+
 ## 🚀 Kurulum
 
 ### 🪟 Windows (PowerShell)
@@ -77,13 +96,14 @@
    Set-Location Antigravity-Themes
    ```
 
-2. İstediğiniz tema klasörünü (veya her ikisini) Antigravity eklenti dizinine kopyalayın:
+2. İstediğiniz tema klasörünü (veya tümünü) Antigravity eklenti dizinine kopyalayın:
    ```powershell
    Copy-Item -Path ".\amsterdam-night-theme" -Destination "$env:USERPROFILE\.gemini\config\plugins\amsterdam-night-theme" -Recurse -Force
    Copy-Item -Path ".\kyoto-rain-theme" -Destination "$env:USERPROFILE\.gemini\config\plugins\kyoto-rain-theme" -Recurse -Force
+   Copy-Item -Path ".\hogwarts-storm-theme" -Destination "$env:USERPROFILE\.gemini\config\plugins\hogwarts-storm-theme" -Recurse -Force
    ```
 
-3. Antigravity uygulamasında **Settings > Appearance > Preset** (veya **Plugins > Themes**) menüsüne gidip **Amsterdam Gece Kanalı** veya **Kyoto Yağmurlu Gece** temasını seçin. ✨
+3. Antigravity uygulamasında **Settings > Appearance > Preset** (veya **Plugins > Themes**) menüsüne gidip **Amsterdam Gece Kanalı**, **Kyoto Yağmurlu Gece** veya **Hogwarts Fırtınalı Gece** temasını seçin. ✨
 
 ---
 
@@ -105,6 +125,13 @@ Antigravity-Themes/
 │   │   └── kyoto-chat-column.svg
 │   └── themes/
 │       └── kyoto-midnight-rain.json
+├── hogwarts-storm-theme/
+│   ├── plugin.json
+│   ├── assets/
+│   │   ├── hogwarts-home.jpg
+│   │   └── hogwarts-chat-column.svg
+│   └── themes/
+│       └── hogwarts-storm-night.json
 ├── LICENSE
 └── README.md
 ```
@@ -125,7 +152,7 @@ Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
 
 # 🌙 Antigravity City Themes
 
-### ✨ Amsterdam Midnight Canal & Kyoto Midnight Rain ✨
+### ✨ Amsterdam Midnight Canal, Kyoto Midnight Rain & Hogwarts Storm Night ✨
 
 <!-- Language Switch Button - English Active -->
 <p>
@@ -133,8 +160,8 @@ Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
 </p>
 
 <p>
-  A curated collection of two atmospheric dark UI theme plugins for <strong>Antigravity</strong>,<br/>
-  inspired by rainy midnight canals, warm streetlamps, and glowing temple lanterns. 🌧️🏮
+  A curated collection of three atmospheric dark UI theme plugins for <strong>Antigravity</strong>,<br/>
+  inspired by rainy midnight canals, glowing temple lanterns, and a snowy thunderstorm over Hogwarts. 🌧️🏮⚡❄️
 </p>
 
 </div>
@@ -181,6 +208,25 @@ Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
 
 ---
 
+### ⚡ 3. Hogwarts Storm Night (`hogwarts-storm-theme`)
+
+> Inspired by Hogwarts Castle under a midnight winter snowstorm, pairing warm candlelight amber accents with electric lightning-blue highlights, a snow-dusted castle wallpaper, and an actively flashing lightning & falling snow CSS SVG chat column overlay.
+
+<p align="center">
+  <img src="hogwarts-storm-theme/assets/hogwarts-home.jpg" alt="Hogwarts Storm Night Preview" width="100%" />
+</p>
+
+| 🎯 Role | 🏷️ Token | 🎨 Color |
+| :--- | :--- | :--- |
+| Background | `background` | ![#0B0E17](https://img.shields.io/badge/-%230B0E17-0B0E17?style=flat-square) `#0B0E17` |
+| Foreground | `foreground` | ![#EAE6DC](https://img.shields.io/badge/-%23EAE6DC-EAE6DC?style=flat-square) `#EAE6DC` |
+| Primary Accent | `primary` | ![#E5AE4E](https://img.shields.io/badge/-%23E5AE4E-E5AE4E?style=flat-square) `#E5AE4E` |
+| Inline Code | `codeForeground` | ![#9DC2F7](https://img.shields.io/badge/-%239DC2F7-9DC2F7?style=flat-square) `#9DC2F7` |
+| Card Surface | `card` | ![#141926](https://img.shields.io/badge/-%23141926-141926?style=flat-square) `#141926` |
+| Link | `link` | ![#F2C46D](https://img.shields.io/badge/-%23F2C46D-F2C46D?style=flat-square) `#F2C46D` |
+
+---
+
 ## 🚀 Installation
 
 ### 🪟 Windows (PowerShell)
@@ -190,6 +236,7 @@ git clone https://github.com/senolsn/Antigravity-Themes.git
 Set-Location Antigravity-Themes
 Copy-Item -Path ".\amsterdam-night-theme" -Destination "$env:USERPROFILE\.gemini\config\plugins\amsterdam-night-theme" -Recurse -Force
 Copy-Item -Path ".\kyoto-rain-theme" -Destination "$env:USERPROFILE\.gemini\config\plugins\kyoto-rain-theme" -Recurse -Force
+Copy-Item -Path ".\hogwarts-storm-theme" -Destination "$env:USERPROFILE\.gemini\config\plugins\hogwarts-storm-theme" -Recurse -Force
 ```
 
 ### 🐧 macOS / Linux
@@ -199,9 +246,10 @@ git clone https://github.com/senolsn/Antigravity-Themes.git
 cd Antigravity-Themes
 cp -r ./amsterdam-night-theme ~/.gemini/config/plugins/
 cp -r ./kyoto-rain-theme ~/.gemini/config/plugins/
+cp -r ./hogwarts-storm-theme ~/.gemini/config/plugins/
 ```
 
-Then open **Settings > Appearance > Preset** (or **Plugins > Themes**) in Antigravity and apply **Amsterdam Gece Kanalı** or **Kyoto Yağmurlu Gece**. ✨
+Then open **Settings > Appearance > Preset** (or **Plugins > Themes**) in Antigravity and apply **Amsterdam Gece Kanalı**, **Kyoto Yağmurlu Gece**, or **Hogwarts Fırtınalı Gece**. ✨
 
 ---
 

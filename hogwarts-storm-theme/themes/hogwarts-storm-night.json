@@ -1,0 +1,62 @@
+{
+  "id": "hogwarts-storm-night",
+  "label": "Hogwarts Fırtınalı Gece",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0B0E17",
+    "foreground": "#EAE6DC",
+    "primary": "#E5AE4E",
+    "primaryForeground": "#120E08",
+    "codeForeground": "#9DC2F7",
+    "sidebar": "#080B12",
+    "card": "#141926",
+    "homeGlow": "#8FB8F828",
+    "border": "#9DC2F71E",
+    "cardBorder": "#E5AE4E2C",
+    "link": "#F2C46D",
+    "success": "#7BC89C",
+    "warning": "#F0B85A",
+    "error": "#EE7B84",
+    "sidebarStrong": "#05070C",
+    "cardStrong": "#1A2132",
+    "borderStrong": "#9DC2F742",
+    "cardBorderStrong": "#E5AE4E54"
+  },
+  "syntax": {
+    "comment": "#8490A8",
+    "punctuation": "#A1AEC4",
+    "property": "#9DC2F7",
+    "deleted": "#EE7B84",
+    "inserted": "#7BC89C",
+    "tag": "#E88C94",
+    "constant": "#F2C46D",
+    "number": "#EFA65A",
+    "string": "#8FD1A9",
+    "attrName": "#E8BA7A",
+    "builtin": "#8EC0FA",
+    "operator": "#D4C9B8",
+    "variable": "#EAE6DC",
+    "attrValue": "#8FD1A9",
+    "keyword": "#B8A6F5",
+    "function": "#F5C56B",
+    "className": "#A7CEF8",
+    "regex": "#E8987A"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hogwarts-home.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/hogwarts-home.jpg",
+      "rendering": "auto",
+      "opacity": 0.85
+    },
+    "chatColumn": {
+      "src": "assets/hogwarts-chat-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
